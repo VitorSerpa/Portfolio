@@ -66,16 +66,16 @@ const About: FC = () => {
                     <h2>Brasileiro</h2>
                     <p> São José dos Campos - SP </p> <br />
                     <p>
-                        <b>Telefone:</b> <a href="https://wa.me/12981312111" target="_blank">12981312111</a>
+                        <b>Telefone:</b> <a href="https://wa.me/12981312111" target="_blank" rel="noopener noreferrer">12981312111</a>
                     </p>
                     <p>
-                        <b>Email:</b> <a href="mailto:vitorserpa123@gmail.com" target="_blank">vitorserpa123@gmail.com</a>
+                        <b>Email:</b> <a href="mailto:vitorserpa123@gmail.com" target="_blank" rel="noopener noreferrer">vitorserpa123@gmail.com</a>
                     </p>
                     <p>
-                        <b>Telefone:</b> <a href="https://wa.me/12981312111" target="_blank">GitHub</a>
+                        <b>Telefone:</b> <a href="https://wa.me/12981312111" target="_blank" rel="noopener noreferrer">GitHub</a>
                     </p>
                     <p>
-                        <b>Linkedin:</b> <a href="https://www.linkedin.com/in/vitor-serpa-925b46322/" target="_blank">Linkedin</a>
+                        <b>Linkedin:</b> <a href="https://www.linkedin.com/in/vitor-serpa-925b46322/" target="_blank" rel="noopener noreferrer">Linkedin</a>
                     </p>
                 </aside>
                 <h1 className={styles.h1Formation}><b>Formação acadêmica:</b></h1>

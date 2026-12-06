@@ -1,4 +1,3 @@
-import { Link } from "react-router-dom";
 import styles from "./Projects.module.css"
 import ProjectCard from "../ProjectCard/ProjectCard";
 import { FC } from "react";

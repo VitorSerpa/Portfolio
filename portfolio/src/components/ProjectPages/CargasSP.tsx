@@ -56,7 +56,7 @@ const CargasSP: FC = () => {
                             <br />
                             <br />O projeto utiliza uma base de dados disponiblizada no site do governo{" "}
                             <b>
-                                <a href="">.gov</a>
+                                .gov
                             </b>{" "}
                             onde são listadas todos os tipos de produtos exportados e importados em cada mês de todos os
                             anos.

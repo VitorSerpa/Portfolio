@@ -1,4 +1,3 @@
-import { a } from 'framer-motion/dist/types.d-B50aGbjN';
 import styles from './ProjectCard.module.css';
 import { useNavigate } from 'react-router-dom';
 

@@ -1,11 +1,8 @@
 import React from "react";
 import styles from "./Header.module.css"
-import { useNavigate, useLocation } from 'react-router-dom';
 
 const Header: React.FC = () => {
 
-    const navigate = useNavigate();
-    const location = useLocation();
 
 
     return (

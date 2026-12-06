@@ -1,4 +1,4 @@
-import React, { FC, useEffect, useRef, useState } from "react";
+import React, { FC, useRef } from "react";
 import styles from "./Main.module.css";
 import ProjectCard from "../ProjectCard/ProjectCard";
 import { useNavigate } from "react-router-dom";

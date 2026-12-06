@@ -1,7 +1,6 @@
-import { title } from "process";
 import { FC } from "react";
 import { useLocation } from 'react-router-dom';
-import { useState, useEffect } from 'react';
+import { useEffect } from 'react';
 import styles from "./Tehnologies.module.css"
 import { useNavigate } from 'react-router-dom';
 
@@ -271,7 +270,7 @@ const Technologies: FC = () => {
     const title = location.state as { title?: string } || {};
     console.log(title)
     for (let i = 0; i <= techs.length; i++) {
-        if (techs[i].title == title) {
+        if (techs[i].title === title) {
             techSelected = techs[i]
             console.log(techSelected)
             break;

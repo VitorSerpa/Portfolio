@@ -31,7 +31,7 @@ const Paint: FC = () => {
                                 </div>
                             ))}
 
-                            <a href="https://github.com/VitorSerpa/CS-Paint" target="_blank" className={styles.seeMore}>
+                            <a href="https://github.com/VitorSerpa/CS-Paint" target="_blank" rel="noopener noreferrer" className={styles.seeMore}>
                                 Baixar Certificado
                             </a>
                         </div>

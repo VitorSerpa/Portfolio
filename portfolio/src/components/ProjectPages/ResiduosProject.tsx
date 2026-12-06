@@ -32,7 +32,7 @@ const Residuos: FC = () => {
                             ))}
                             <a
                                 href="https://github.com/Vitor-Lucas/Trash-Identifier"
-                                target="_blank"
+                                target="_blank" rel="noopener noreferrer"
                                 className={styles.seeMore}
                             >
                                 Ver no GitHub

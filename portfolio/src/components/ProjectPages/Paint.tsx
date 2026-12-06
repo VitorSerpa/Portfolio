@@ -32,7 +32,7 @@ const Paint: FC = () => {
                                 </div>
                             ))}
                            
-                            <a href="https://github.com/VitorSerpa/CS-Paint" target="_blank" className={styles.seeMore}>Ver no GitHub</a>
+                            <a href="https://github.com/VitorSerpa/CS-Paint" target="_blank" rel="noopener noreferrer" className={styles.seeMore}>Ver no GitHub</a>
                         </div>
 
                         <video className={styles.video} src="/videos/paintVideo.mp4" autoPlay controls></video>
