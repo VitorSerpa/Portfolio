@@ -6,6 +6,17 @@ import { FC } from "react";
 
 const projectList = [
     {
+        projectName: "Data Panic: Sistema de Monitoramento e Alertas de Desastres Naturais",
+        normalImg: "/images/normalImages/dataPanic.png",
+        darkImg: "/images/darkImages/dataPanic.png",
+        description: "Plataforma WEB de monitoramento meteorológico e alertas para a Defesa Civil.",
+        svgs: [
+            "typescript", "react", "node"
+        ],
+        large: false,
+        linkToProject: "/projetos/dataPanic"
+    },
+    {
         projectName: "Plataforma para análise gráfica de exportações e importações feitas pelo Estado de SP",
         normalImg: "/images/normalImages/chartGif.gif",
         darkImg: "/images/darkImages/analiseSP.png",

@@ -14,6 +14,7 @@ import CargasSP from './components/ProjectPages/CargasSP';
 import Technologies from './components/Techs/Technologies';
 import Paint from "./components/ProjectPages/Paint"
 import Residuos from "./components/ProjectPages/ResiduosProject"
+import DataPanic from "./components/ProjectPages/DataPanic"
 import './App.css';
 import "./global.css"
 import { FC } from 'react';
@@ -43,6 +44,7 @@ const App: FC = ()=>{
               <Route path='/projetos/cargasSP' element={<CargasSP />} />
               <Route path='/projetos/paint' element={<Paint />} />
               <Route path='/projetos/residuos' element={<Residuos />} />
+              <Route path='/projetos/dataPanic' element={<DataPanic />} />
               <Route path='*' element={<NotFound/>}/>
             </Routes>
           </div>
